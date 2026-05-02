@@ -1,0 +1,53 @@
+============================================================
+            AI RESUME ANALYZER REPORT
+============================================================
+Report Generated: 2026-05-02 12:25:06
+
+Candidate Email: indiancricketteam@gmail.com
+Candidate Phone: 8943732546
+
+Resume Match Score: 100.00%
+
+Matched players:
+  ✓ All-Rounders
+  ✓ Arshdeep Singh
+  ✓ Axar Patel
+  ✓ Bowlers
+  ✓ Hardik Pandya
+  ✓ Jasprit Bumrah
+  ✓ Kl Rahul
+  ✓ Ravindra Jadeja
+  ✓ Rohit Sharma
+  ✓ Shreyas Iyer
+  ✓ Shubman Gill
+  ✓ Suryakumar Yadav
+  ✓ Virat Kohli
+
+Missing players:
+  No missing players. Excellent match!
+
+Resume players Found:
+  - All-Rounders
+  - Arshdeep Singh
+  - Axar Patel
+  - Bowlers
+  - Hardik Pandya
+  - Ishan Kishan
+  - Jasprit Bumrah
+  - Kl Rahul
+  - Kuldeep Yadav
+  - Mohammed Shami
+  - Mohammed Siraj
+  - Ravindra Jadeja
+  - Rishabh Pant
+  - Rohit Sharma
+  - Shreyas Iyer
+  - Shubman Gill
+  - Suryakumar Yadav
+  - Virat Kohli
+  - Washington Sundar
+  - Yuzvendra Chaha
+
+Recommendation:
+  Strong players. Highly recommended for selection.
+============================================================
